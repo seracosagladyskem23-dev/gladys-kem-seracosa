@@ -1,0 +1,6 @@
+{
+  "name": "Kafoodie",
+  "description": "Curated culinary food hall marketplace for exploring independent stalls, browsing seasonal menus, managing your profile, and placing pickup or delivery orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
